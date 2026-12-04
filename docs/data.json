@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 13:40 UTC",
+ "updated": "2026-12-04 19:49 UTC",
  "symbol": "^NSEI",
  "capital": 100000,
  "paper_start": "2026-11-06",
@@ -9,16 +9,16 @@
  "patterns": [
   {
    "label": "Overnight (prev close to open)",
-   "n": 2754,
-   "mean_pct": 0.1072,
+   "n": 2753,
+   "mean_pct": 0.1073,
    "t": 8.79,
    "up_pct": 66.4
   },
   {
    "label": "Intraday (open to close)",
-   "n": 2754,
-   "mean_pct": -0.0587,
-   "t": -3.74,
+   "n": 2753,
+   "mean_pct": -0.0589,
+   "t": -3.75,
    "up_pct": 46.9
   },
   {
@@ -58,10 +58,10 @@
   },
   {
    "label": "Intraday in down regime",
-   "n": 522,
-   "mean_pct": 0.0033,
-   "t": 0.07,
-   "up_pct": 48.7
+   "n": 521,
+   "mean_pct": 0.0026,
+   "t": 0.06,
+   "up_pct": 48.6
   },
   {
    "label": "Intraday in sideways regime",
@@ -93,10 +93,10 @@
   },
   {
    "label": "Intraday on Thu",
-   "n": 556,
-   "mean_pct": -0.081,
-   "t": -2.59,
-   "up_pct": 45.3
+   "n": 555,
+   "mean_pct": -0.0819,
+   "t": -2.61,
+   "up_pct": 45.2
   },
   {
    "label": "Intraday on Fri",
@@ -6422,7 +6422,7 @@
     "win": 41.9,
     "costs": 153284.0,
     "tstat": -6.56,
-    "maxdd": -225251.0
+    "maxdd": -223899.0
    },
    "in_sample": {
     "trades": 1069,
@@ -6431,7 +6431,7 @@
     "win": 41.7,
     "costs": 130877.0,
     "tstat": -6.04,
-    "maxdd": -197560.0
+    "maxdd": -196207.0
    },
    "out_of_sample": {
     "trades": 183,
@@ -6459,7 +6459,7 @@
      "win": 48.1,
      "costs": 35386.0,
      "tstat": -2.25,
-     "maxdd": -44517.0
+     "maxdd": -43165.0
     },
     "sideways": {
      "trades": 355,
