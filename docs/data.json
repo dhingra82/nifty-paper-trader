@@ -1,39 +1,39 @@
 {
- "updated": "2026-12-16 05:07 UTC",
+ "updated": "2026-12-16 20:22 UTC",
  "symbol": "^NSEI",
  "capital": 100000,
  "paper_start": "2026-11-06",
- "last_data_date": "2026-12-16",
- "oos_from": "2024-12-16",
+ "last_data_date": "2026-12-15",
+ "oos_from": "2024-12-15",
  "current_regime": "up",
  "patterns": [
   {
    "label": "Overnight (prev close to open)",
    "n": 2753,
-   "mean_pct": 0.106,
-   "t": 8.69,
-   "up_pct": 66.3
+   "mean_pct": 0.1063,
+   "t": 8.72,
+   "up_pct": 66.4
   },
   {
    "label": "Intraday (open to close)",
    "n": 2753,
-   "mean_pct": -0.0585,
-   "t": -3.73,
-   "up_pct": 47.0
+   "mean_pct": -0.0587,
+   "t": -3.74,
+   "up_pct": 46.9
   },
   {
    "label": "Intraday after Gap up > 0.3%",
-   "n": 860,
-   "mean_pct": -0.0656,
-   "t": -2.25,
+   "n": 861,
+   "mean_pct": -0.0661,
+   "t": -2.26,
    "up_pct": 48.8
   },
   {
    "label": "Intraday after Gap down < -0.3%",
-   "n": 388,
-   "mean_pct": 0.0337,
+   "n": 387,
+   "mean_pct": 0.0335,
    "t": 0.57,
-   "up_pct": 50.5
+   "up_pct": 50.4
   },
   {
    "label": "Intraday after Gap up > 1.0%",
@@ -52,8 +52,8 @@
   {
    "label": "Intraday in up regime",
    "n": 1498,
-   "mean_pct": -0.081,
-   "t": -4.67,
+   "mean_pct": -0.0814,
+   "t": -4.69,
    "up_pct": 46.3
   },
   {
@@ -79,17 +79,17 @@
   },
   {
    "label": "Intraday on Tue",
-   "n": 550,
-   "mean_pct": -0.0638,
-   "t": -1.92,
-   "up_pct": 44.0
+   "n": 551,
+   "mean_pct": -0.0645,
+   "t": -1.94,
+   "up_pct": 43.9
   },
   {
    "label": "Intraday on Wed",
-   "n": 555,
-   "mean_pct": -0.0462,
-   "t": -1.29,
-   "up_pct": 46.5
+   "n": 554,
+   "mean_pct": -0.0464,
+   "t": -1.3,
+   "up_pct": 46.4
   },
   {
    "label": "Intraday on Thu",
@@ -110,11 +110,11 @@
   "Gap fade (>0.3%)": {
    "all": {
     "trades": 1248,
-    "net": -83300.0,
-    "avg_pct": -0.0667,
-    "win": 43.0,
+    "net": -82938.0,
+    "avg_pct": -0.0665,
+    "win": 43.1,
     "costs": 152819.0,
-    "tstat": -2.45,
+    "tstat": -2.44,
     "maxdd": -87727.0
    },
    "in_sample": {
@@ -128,21 +128,21 @@
    },
    "out_of_sample": {
     "trades": 185,
-    "net": -17706.0,
-    "avg_pct": -0.0957,
-    "win": 42.7,
+    "net": -17344.0,
+    "avg_pct": -0.0937,
+    "win": 43.2,
     "costs": 22654.0,
-    "tstat": -1.82,
-    "maxdd": -19104.0
+    "tstat": -1.78,
+    "maxdd": -19349.0
    },
    "by_regime": {
     "up": {
      "trades": 610,
-     "net": -43316.0,
-     "avg_pct": -0.071,
-     "win": 42.5,
+     "net": -42953.0,
+     "avg_pct": -0.0704,
+     "win": 42.6,
      "costs": 74693.0,
-     "tstat": -2.31,
+     "tstat": -2.29,
      "maxdd": -46716.0
     },
     "down": {
@@ -166,11 +166,11 @@
    },
    "paper": {
     "trades": 11,
-    "net": 1465.0,
-    "avg_pct": 0.1331,
-    "win": 45.5,
+    "net": 1827.0,
+    "avg_pct": 0.1661,
+    "win": 54.5,
     "costs": 1347.0,
-    "tstat": 0.4,
+    "tstat": 0.5,
     "maxdd": -3575.0
    },
    "verdict": "no reliable edge after costs",
@@ -2172,8 +2172,8 @@
      -83264.0
     ],
     [
-     "2026-12-16",
-     -83300.0
+     "2026-12-15",
+     -82938.0
     ]
    ],
    "paper_trades": [
@@ -2248,11 +2248,11 @@
      "net": 1172.0
     },
     {
-     "date": "2026-12-16",
-     "pos": 1,
-     "gross": 86.0,
+     "date": "2026-12-15",
+     "pos": -1,
+     "gross": 448.0,
      "cost": 122.0,
-     "net": -37.0
+     "net": 326.0
     }
    ]
   },
@@ -4321,7 +4321,7 @@
      -11979.0
     ],
     [
-     "2026-12-16",
+     "2026-12-15",
      -11979.0
     ]
    ],
@@ -6407,7 +6407,7 @@
      10427.0
     ],
     [
-     "2026-12-16",
+     "2026-12-15",
      10427.0
     ]
    ],
@@ -6431,12 +6431,12 @@
   "Gap follow (>0.3%)": {
    "all": {
     "trades": 1248,
-    "net": -222313.0,
-    "avg_pct": -0.1781,
+    "net": -222676.0,
+    "avg_pct": -0.1784,
     "win": 41.8,
-    "costs": 152795.0,
-    "tstat": -6.54,
-    "maxdd": -222569.0
+    "costs": 152794.0,
+    "tstat": -6.55,
+    "maxdd": -222594.0
    },
    "in_sample": {
     "trades": 1063,
@@ -6449,22 +6449,22 @@
    },
    "out_of_sample": {
     "trades": 185,
-    "net": -27600.0,
-    "avg_pct": -0.1492,
+    "net": -27962.0,
+    "avg_pct": -0.1511,
     "win": 42.2,
     "costs": 22652.0,
-    "tstat": -2.83,
-    "maxdd": -28827.0
+    "tstat": -2.87,
+    "maxdd": -28852.0
    },
    "by_regime": {
     "up": {
      "trades": 610,
-     "net": -106059.0,
-     "avg_pct": -0.1739,
+     "net": -106421.0,
+     "avg_pct": -0.1745,
      "win": 41.1,
      "costs": 74682.0,
-     "tstat": -5.65,
-     "maxdd": -106724.0
+     "tstat": -5.67,
+     "maxdd": -107086.0
     },
     "down": {
      "trades": 283,
@@ -6487,12 +6487,12 @@
    },
    "paper": {
     "trades": 11,
-    "net": -4158.0,
-    "avg_pct": -0.378,
+    "net": -4521.0,
+    "avg_pct": -0.411,
     "win": 45.5,
     "costs": 1346.0,
-    "tstat": -1.13,
-    "maxdd": -4496.0
+    "tstat": -1.23,
+    "maxdd": -4521.0
    },
    "verdict": "no reliable edge after costs",
    "equity": [
@@ -8493,8 +8493,8 @@
      -222105.0
     ],
     [
-     "2026-12-16",
-     -222313.0
+     "2026-12-15",
+     -222676.0
     ]
    ],
    "paper_trades": [
@@ -8569,22 +8569,22 @@
      "net": -1418.0
     },
     {
-     "date": "2026-12-16",
-     "pos": -1,
-     "gross": -86.0,
+     "date": "2026-12-15",
+     "pos": 1,
+     "gross": -448.0,
      "cost": 122.0,
-     "net": -208.0
+     "net": -570.0
     }
    ]
   },
   "Trend-day long": {
    "all": {
     "trades": 1207,
-    "net": -242094.0,
-    "avg_pct": -0.2006,
+    "net": -242628.0,
+    "avg_pct": -0.201,
     "win": 38.1,
     "costs": 147764.0,
-    "tstat": -11.09,
+    "tstat": -11.12,
     "maxdd": -244022.0
    },
    "in_sample": {
@@ -8598,21 +8598,21 @@
    },
    "out_of_sample": {
     "trades": 97,
-    "net": -12847.0,
-    "avg_pct": -0.1324,
+    "net": -13381.0,
+    "avg_pct": -0.1379,
     "win": 37.1,
     "costs": 11877.0,
-    "tstat": -2.58,
+    "tstat": -2.68,
     "maxdd": -15216.0
    },
    "by_regime": {
     "up": {
      "trades": 1207,
-     "net": -242094.0,
-     "avg_pct": -0.2006,
+     "net": -242628.0,
+     "avg_pct": -0.201,
      "win": 38.1,
      "costs": 147764.0,
-     "tstat": -11.09,
+     "tstat": -11.12,
      "maxdd": -244022.0
     },
     "down": {
@@ -8636,12 +8636,12 @@
    },
    "paper": {
     "trades": 5,
-    "net": -18.0,
-    "avg_pct": -0.0037,
+    "net": -552.0,
+    "avg_pct": -0.1104,
     "win": 20.0,
     "costs": 612.0,
-    "tstat": -0.01,
-    "maxdd": -810.0
+    "tstat": -0.32,
+    "maxdd": -915.0
    },
    "verdict": "no reliable edge after costs",
    "equity": [
@@ -10642,8 +10642,8 @@
      -242057.0
     ],
     [
-     "2026-12-16",
-     -242094.0
+     "2026-12-15",
+     -242628.0
     ]
    ],
    "paper_trades": [
@@ -10676,22 +10676,22 @@
      "net": -344.0
     },
     {
-     "date": "2026-12-16",
+     "date": "2026-12-15",
      "pos": 1,
-     "gross": 86.0,
+     "gross": -448.0,
      "cost": 122.0,
-     "net": -37.0
+     "net": -570.0
     }
    ]
   },
   "Swing long (trend) - 'Trades' = days held": {
    "all": {
     "trades": 1207,
-    "net": 43297.0,
-    "avg_pct": 0.0359,
+    "net": 43634.0,
+    "avg_pct": 0.0362,
     "win": 54.9,
     "costs": 13375.0,
-    "tstat": 1.67,
+    "tstat": 1.68,
     "maxdd": -15007.0
    },
    "in_sample": {
@@ -10705,21 +10705,21 @@
    },
    "out_of_sample": {
     "trades": 97,
-    "net": -713.0,
-    "avg_pct": -0.0074,
+    "net": -377.0,
+    "avg_pct": -0.0039,
     "win": 47.4,
     "costs": 1311.0,
-    "tstat": -0.14,
+    "tstat": -0.07,
     "maxdd": -4911.0
    },
    "by_regime": {
     "up": {
      "trades": 1207,
-     "net": 43297.0,
-     "avg_pct": 0.0359,
+     "net": 43634.0,
+     "avg_pct": 0.0362,
      "win": 54.9,
      "costs": 13375.0,
-     "tstat": 1.67,
+     "tstat": 1.68,
      "maxdd": -15007.0
     },
     "down": {
@@ -10743,11 +10743,11 @@
    },
    "paper": {
     "trades": 5,
-    "net": -726.0,
-    "avg_pct": -0.1451,
+    "net": -389.0,
+    "avg_pct": -0.0777,
     "win": 40.0,
     "costs": 262.0,
-    "tstat": -0.49,
+    "tstat": -0.28,
     "maxdd": -970.0
    },
    "verdict": "no reliable edge after costs",
@@ -12749,8 +12749,8 @@
      43877.0
     ],
     [
-     "2026-12-16",
-     43297.0
+     "2026-12-15",
+     43634.0
     ]
    ],
    "paper_trades": [
@@ -12783,11 +12783,11 @@
      "net": 37.0
     },
     {
-     "date": "2026-12-16",
+     "date": "2026-12-15",
      "pos": 1,
-     "gross": -456.0,
+     "gross": -119.0,
      "cost": 124.0,
-     "net": -580.0
+     "net": -243.0
     }
    ]
   }
